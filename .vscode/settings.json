@@ -1,0 +1,5 @@
+{
+  "openscad.launchPath": "C:\\Users\\rogos\\Desktop\\Bambu\\tools\\openscad\\OpenSCAD-2026.12.12-x86-64\\openscad.exe",
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "files.associations": { "*.scad": "scad" }
+}
